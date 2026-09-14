@@ -5,9 +5,10 @@
 guardrails on costs, security, accuracy. All enforcing data protection compliance.**
 
 Each venture takes the messy reality of one domain — world sport, corporate
-emissions, the political record, medical-technology compliance, major losses — and
-turns it into audited, decision-ready output. They don't share data; they share a
-way of working: **govern first, compute in the open, disclose with a citation.**
+emissions, the political record, medical-technology compliance, major losses,
+physical commodity trading — and turns it into audited, decision-ready output.
+They don't share data; they share a way of working: **govern first, compute in
+the open, disclose with a citation.**
 
 ```mermaid
 flowchart LR
@@ -17,10 +18,11 @@ flowchart LR
     B --> P3["WM-OS / OPED<br/>political record"]
     B --> P4["MEDTEC COMPLIANCE<br/>med-tech compliance"]
     B --> P5["LARGE LOSS ADJUSTMENT<br/>major losses"]
-    P1 & P2 & P3 & P4 & P5 --> OUT["GOVERNED OUTPUT<br/>dashboards · disclosure · syndication · cited answers"]
+    B --> P6["DIGASSAY<br/>commodity trading"]
+    P1 & P2 & P3 & P4 & P5 & P6 --> OUT["GOVERNED OUTPUT<br/>dashboards · disclosure · syndication · cited answers"]
     classDef n fill:#D9DDE1,stroke:#39414A,color:#232A31,stroke-width:2px;
     classDef c fill:#2E3A45,stroke:#1B222A,color:#FFFFFF,stroke-width:4px;
-    class EXT,P1,P2,P3,P4,P5,OUT n; class B c;
+    class EXT,P1,P2,P3,P4,P5,P6,OUT n; class B c;
 ```
 
 ## The portfolio
@@ -29,10 +31,11 @@ flowchart LR
 |---|---|---|---|---|
 | **Sportgramme** | [sportgramme](https://github.com/sportgramme) |[https://www.sportgramme.com](https://www.sportgramme.com)| The single source of truth for world sport — data, media and market intelligence, unified and syndicated globally |Sponsor opportunities live|
 | **Sustina** | [sustina-nrgpix](https://github.com/sustina-nrgpix) |[https://sustina.nrgpix.com](https://sustina.nrgpix.com)| ESG and sustainability reporting for business — one governed data foundation, audited Scope 1, 2 and 3 disclosure delivered as a service |Sponsor opportunities live|
-| **WM-OS** | [wm-os-com](https://github.com/wm-os-com) |[https://www.wm-os-com](https://www.wm-os.com)| Continuous political analysis and lobbying monitoring — the public record of Parliament turned into decision-ready intelligence |CHRYSALIS |
+| **WM-OS** | [wm-os-com](https://github.com/wm-os-com) |[https://www.wm-os.com](https://www.wm-os.com)| Continuous political analysis and lobbying monitoring — the public record of Parliament turned into decision-ready intelligence |CHRYSALIS |
 | **OPED** | [oped-wm-os](https://github.com/oped-wm-os) |[https://oped.wm-os.com](https://oped.wm-os.com)| A knowledge base and analysis of the debate shaping political policy and decision-making globally |BLOOMING|
 | **MedTec Compliance** | [MedTec-Compliance](https://github.com/MedTec-Compliance) |[https://precmed.nrgpix.com](https://precmed.nrgpix.com)| Medical-technology regulatory compliance and clinical knowledge, backed by an on-premise, cited-source assistant |BLOOMING |
 | **Large Loss Adjustment** | [LargeLoss](https://github.com/LargeLoss) |---| Knowledge and predictive models for major marine, mining and insurance losses |CHRYSALIS |
+| **DIGASSAY** | [DIGASSAY](https://github.com/DIGASSAY) |[https://digassay.nrgpix.com](https://digassay.nrgpix.com)| Digital infrastructure for physical commodity trading — contracts, quality, logistics and settlement, with a hash-linked immutable record of the trade lifecycle |BLOOMING|
 
 ## One operating model
 
@@ -56,4 +59,4 @@ Every product is built the same way:
 
 
 ---
-Copyright © 2024–2026 Neill Watcyn-Palmer. All rights reserved. Proprietary.
+Copyright © 2024–2026 Neil Watcyn-Palmer. All rights reserved. Proprietary.
