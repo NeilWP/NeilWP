@@ -12,17 +12,24 @@ the open, disclose with a citation.**
 
 ```mermaid
 flowchart LR
-    EXT["EXTERNAL REALITY<br/>vendors · documents · filings · feeds"] --> B(("ONE OPERATING MODEL<br/>ingest · govern<br/>compute · disclose"))
-    B --> P1["SPORTGRAMME<br/>world sport"]
-    B --> P2["SUSTINA<br/>ESG reporting"]
-    B --> P3["WM-OS / OPED<br/>political record"]
-    B --> P4["MEDTEC COMPLIANCE<br/>med-tech compliance"]
-    B --> P5["LARGE LOSS ADJUSTMENT<br/>major losses"]
-    B --> P6["DIGASSAY<br/>commodity trading"]
-    P1 & P2 & P3 & P4 & P5 & P6 --> OUT["GOVERNED OUTPUT<br/>dashboards · disclosure · syndication · cited answers"]
+    EXT["EXTERNAL REALITY<br/>vendors · documents · filings · feeds"] --> K(("Connectors"))
+    K-->B(("ONE OPERATING MODEL<br/>ingest · govern<br/>compute · disclose"))
+    B<--> P0(("Process"))
+    G0(("Govern"))
+    G1(("Govern"))
+    P1["SPORTGRAMME<br/>world sport"]
+    P2["SUSTINA<br/>ESG reporting"]
+    P3["WM-OS / OPED<br/>political record"]
+    P4["MEDTEC COMPLIANCE<br/>med-tech compliance"]
+    P5["LARGE LOSS ADJUSTMENT<br/>major losses"]
+    P6["DIGASSAY<br/>commodity trading"]
+    
+    P0 <--> G1 --> P1 & P2 & P3 & P4 & P5 & P6
+    P1 & P2 & P3 & P4 & P5 & P6 --> G0
+    G0 -->OUT["GOVERNED OUTPUT<br/>dashboards · disclosure · syndication · cited answers"]
     classDef n fill:#D9DDE1,stroke:#39414A,color:#232A31,stroke-width:2px;
     classDef c fill:#2E3A45,stroke:#1B222A,color:#FFFFFF,stroke-width:4px;
-    class EXT,P1,P2,P3,P4,P5,P6,OUT n; class B c;
+    class EXT,P1,P2,P3,P4,P5,P6,OUT n; class B,G0,G1,K,P0 c;
 ```
 
 ## The portfolio
